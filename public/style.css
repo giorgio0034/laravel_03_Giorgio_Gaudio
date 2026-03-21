@@ -1,0 +1,15 @@
+.bg-background{
+    background-image: url(2abc6fcd26afe43b3967aef4824033a8.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+h1,h5{
+    color:blueviolet;
+}
+
+p{
+    color:blue;
+}
